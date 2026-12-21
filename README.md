@@ -3,7 +3,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img src="assets/hero-dark.svg" alt="Bharath Chandra. Performance-first systems, GPU runtimes, research." width="100%">
+    <img src="assets/hero-dark.svg" alt="Bharath Chandra. Performance-first systems, GPU runtimes, research." width="400">
   </picture>
   <br />
   <br />
@@ -22,7 +22,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/strip-glance-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/strip-glance-light.svg">
-    <img src="assets/strip-glance-dark.svg" alt="" width="100%">
+    <img src="assets/strip-glance-dark.svg" alt="" width="340">
   </picture>
 </div>
 
@@ -32,7 +32,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/timeline-light.svg">
-    <img src="assets/timeline-dark.svg" alt="Career timeline: Associate Researcher at the Adidas Center, ASU, 2023 to 2025; M.S. in December 2024; Research Assistant at Texas Tech, 2025 to 2026; founder of ScholarLM since 2025." width="600">
+    <img src="assets/timeline-dark.svg" alt="Career timeline: Associate Researcher at the Adidas Center, ASU, 2023 to 2025; M.S. in December 2024; Research Assistant at Texas Tech, 2025 to 2026; founder of ScholarLM since 2025." width="340">
   </picture>
 </div>
 
@@ -46,7 +46,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/strip-upstream-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/strip-upstream-light.svg">
-    <img src="assets/strip-upstream-dark.svg" alt="" width="100%">
+    <img src="assets/strip-upstream-dark.svg" alt="" width="340">
   </picture>
 </div>
 
@@ -56,7 +56,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/upstream-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/upstream-light.svg">
-    <img src="assets/upstream-dark.svg" alt="Upstream pull requests. Merged: libc 5609, objc2 870, iceoryx2-go 1, gitoxide 3242. Open: iceoryx2-go 8." width="600">
+    <img src="assets/upstream-dark.svg" alt="Upstream pull requests. Merged: libc 5609, objc2 870, iceoryx2-go 1, gitoxide 3242. Open: iceoryx2-go 8." width="340">
   </picture>
 </div>
 
@@ -76,7 +76,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/strip-measured-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/strip-measured-light.svg">
-    <img src="assets/strip-measured-dark.svg" alt="" width="100%">
+    <img src="assets/strip-measured-dark.svg" alt="" width="340">
   </picture>
 </div>
 
@@ -88,7 +88,7 @@ Each figure comes from the project's own benchmark record, with its conditions. 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/results-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/results-light.svg">
-    <img src="assets/results-dark.svg" alt="Before and after: Waylode 30k-commit refresh 25.19 to 1.11 ms; Gusset Go to Rust call 90.3 to 10.6 µs; ojas checkpointed peak memory 18.08 to 3.96 GB; MANVI input tokens 245,117 to 110,621." width="600">
+    <img src="assets/results-dark.svg" alt="Before and after: Waylode 30k-commit refresh 25.19 to 1.11 ms; Gusset Go to Rust call 90.3 to 10.6 µs; ojas checkpointed peak memory 18.08 to 3.96 GB; MANVI input tokens 245,117 to 110,621." width="340">
   </picture>
 </div>
 
@@ -96,7 +96,7 @@ Each figure comes from the project's own benchmark record, with its conditions. 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/speedups-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/speedups-light.svg">
-    <img src="assets/speedups-dark.svg" alt="Speedup ranges against other tools. The table below gives each range with its conditions." width="600">
+    <img src="assets/speedups-dark.svg" alt="Speedup ranges against other tools. The table below gives each range with its conditions." width="340">
   </picture>
 </div>
 
@@ -104,7 +104,7 @@ Each figure comes from the project's own benchmark record, with its conditions. 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/memory-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/memory-light.svg">
-    <img src="assets/memory-dark.svg" alt="Peak memory before and after: ojas checkpointing 18.08 to 3.96 GB; ojas LoRA gradient skipping 11.81 to 6.63 GB; tessl fits in 1,911 MiB where PyTorch runs out at 33.6 GiB." width="600">
+    <img src="assets/memory-dark.svg" alt="Peak memory before and after: ojas checkpointing 18.08 to 3.96 GB; ojas LoRA gradient skipping 11.81 to 6.63 GB; tessl fits in 1,911 MiB where PyTorch runs out at 33.6 GiB." width="340">
   </picture>
 </div>
 
@@ -112,7 +112,7 @@ Each figure comes from the project's own benchmark record, with its conditions. 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/tokens-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/tokens-light.svg">
-    <img src="assets/tokens-dark.svg" alt="MANVI input tokens per unit, showing how much read-only batching and Starlark scripting each removed." width="600">
+    <img src="assets/tokens-dark.svg" alt="MANVI input tokens per unit, showing how much read-only batching and Starlark scripting each removed." width="340">
   </picture>
 </div>
 
@@ -120,7 +120,7 @@ Each figure comes from the project's own benchmark record, with its conditions. 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/litqa2-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/litqa2-light.svg">
-    <img src="assets/litqa2-dark.svg" alt="ScholarLM on 199 LitQA2 questions: 85 correct, 2 wrong, 112 declined to answer." width="600">
+    <img src="assets/litqa2-dark.svg" alt="ScholarLM on 199 LitQA2 questions: 85 correct, 2 wrong, 112 declined to answer." width="340">
   </picture>
 </div>
 
@@ -143,7 +143,7 @@ Each figure comes from the project's own benchmark record, with its conditions. 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/strip-stack-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/strip-stack-light.svg">
-    <img src="assets/strip-stack-dark.svg" alt="" width="100%">
+    <img src="assets/strip-stack-dark.svg" alt="" width="340">
   </picture>
 </div>
 
@@ -155,7 +155,7 @@ Each project is a module the next one is built on. Every arrow below is a real d
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-    <img src="assets/stack-dark.svg" alt="Dependency map of the stack, grouped into products, agent tools, engines, kernels and research. The labelled diagram below lists every edge." width="600">
+    <img src="assets/stack-dark.svg" alt="Dependency map of the stack, grouped into products, agent tools, engines, kernels and research. The labelled diagram below lists every edge." width="340">
   </picture>
 </div>
 
@@ -225,29 +225,29 @@ flowchart TB
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/strip-projects-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/strip-projects-light.svg">
-    <img src="assets/strip-projects-dark.svg" alt="" width="100%">
+    <img src="assets/strip-projects-dark.svg" alt="" width="340">
   </picture>
 </div>
 
 ## Core projects
 
 <div align="center">
-  <a href="https://github.com/bharathvbcr/tessl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-tessl-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-tessl-light.svg"><img src="assets/card-tessl-dark.svg" alt="tessl: 3.06–4.37× faster EmbedGemma 2 inference than PyTorch MPS" width="49%"></picture></a>
-  <a href="https://github.com/bharathvbcr/sparsl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-sparsl-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-sparsl-light.svg"><img src="assets/card-sparsl-dark.svg" alt="sparsl: Bit for bit reproducible kernels for spiking-network simulation" width="49%"></picture></a>
-  <a href="https://github.com/bharathvbcr/ojas"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ojas-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-ojas-light.svg"><img src="assets/card-ojas-dark.svg" alt="ojas: −78% peak training memory with activation checkpointing" width="49%"></picture></a>
-  <a href="https://github.com/bharathvbcr/gusset"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-gusset-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-gusset-light.svg"><img src="assets/card-gusset-dark.svg" alt="Gusset: 8.5× cheaper calls from a Go service into Rust" width="49%"></picture></a>
-  <a href="https://github.com/bharathvbcr/DevCouncil"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-devmap-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-devmap-light.svg"><img src="assets/card-devmap-dark.svg" alt="DevCouncil · DevMap: 1.6–21× faster cold indexing than four rival code-graph tools" width="49%"></picture></a>
-  <a href="https://github.com/bharathvbcr/Manvi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-manvi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-manvi-light.svg"><img src="assets/card-manvi-dark.svg" alt="MANVI: −54% coding-agent input tokens across 600 runs" width="49%"></picture></a>
-  <a href="https://github.com/bharathvbcr/Jarvis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-jarvis-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-jarvis-light.svg"><img src="assets/card-jarvis-dark.svg" alt="Jarvis: No model decisions when replaying learned desktop tasks" width="49%"></picture></a>
-  <a href="https://github.com/bharathvbcr/GitPulse"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-waylode-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-waylode-light.svg"><img src="assets/card-waylode-dark.svg" alt="Waylode: 1.11 ms to refresh 30k commits, down from 25.19 ms" width="49%"></picture></a>
-  <a href="https://scholarlm.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-scholarlm-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-scholarlm-light.svg"><img src="assets/card-scholarlm-dark.svg" alt="ScholarLM: 97.7% precision on the LitQA2 questions it answered" width="49%"></picture></a>
-  <a href="https://github.com/bharathvbcr/DevType"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-devtype-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-devtype-light.svg"><img src="assets/card-devtype-dark.svg" alt="DevType: Offline proofread, rewrite and translate, all on your Mac" width="49%"></picture></a>
-  <a href="https://github.com/bharathvbcr/Vani"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-vani-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-vani-light.svg"><img src="assets/card-vani-dark.svg" alt="Vani: 0.17 s best time for a 500-posting update, down from 2.92 s" width="49%"></picture></a>
-  <a href="https://github.com/bharathvbcr/Brain-Inspired_Neural_Network"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-binn-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-binn-light.svg"><img src="assets/card-binn-dark.svg" alt="BINN: 0.8320 on Spiking Heidelberg Digits, 12 of 12 seeds at 0.80 or more" width="49%"></picture></a>
-  <a href="https://github.com/bharathvbcr/SpikeTrack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-spiketrack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-spiketrack-light.svg"><img src="assets/card-spiketrack-dark.svg" alt="SpikeTrack: 0.5695 held-out HOTA, against 0.5700 at full precision" width="49%"></picture></a>
-  <a href="https://github.com/bharathvbcr/Lappi-decision"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-lappi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-lappi-light.svg"><img src="assets/card-lappi-dark.svg" alt="Lappi: 0.857 top-1 on typed choices in the v0.1 preview" width="49%"></picture></a>
-  <a href="https://github.com/bharathvbcr/nanolab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-nanolab-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-nanolab-light.svg"><img src="assets/card-nanolab-dark.svg" alt="nanolab: 378/378 checks passing in a small language-model training lab" width="49%"></picture></a>
-  <a href="https://github.com/bharathvbcr/gemma-metal"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-gemma-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-gemma-light.svg"><img src="assets/card-gemma-dark.svg" alt="gemma-metal: Split KV ring caches for sliding and global attention" width="49%"></picture></a>
+  <a href="https://github.com/bharathvbcr/tessl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-tessl-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-tessl-light.svg"><img src="assets/card-tessl-dark.svg" alt="tessl: 3.06–4.37× faster EmbedGemma 2 inference than PyTorch MPS" width="200"></picture></a>
+  <a href="https://github.com/bharathvbcr/sparsl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-sparsl-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-sparsl-light.svg"><img src="assets/card-sparsl-dark.svg" alt="sparsl: Bit for bit reproducible kernels for spiking-network simulation" width="200"></picture></a>
+  <a href="https://github.com/bharathvbcr/ojas"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ojas-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-ojas-light.svg"><img src="assets/card-ojas-dark.svg" alt="ojas: −78% peak training memory with activation checkpointing" width="200"></picture></a>
+  <a href="https://github.com/bharathvbcr/gusset"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-gusset-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-gusset-light.svg"><img src="assets/card-gusset-dark.svg" alt="Gusset: 8.5× cheaper calls from a Go service into Rust" width="200"></picture></a>
+  <a href="https://github.com/bharathvbcr/DevCouncil"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-devmap-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-devmap-light.svg"><img src="assets/card-devmap-dark.svg" alt="DevCouncil · DevMap: 1.6–21× faster cold indexing than four rival code-graph tools" width="200"></picture></a>
+  <a href="https://github.com/bharathvbcr/Manvi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-manvi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-manvi-light.svg"><img src="assets/card-manvi-dark.svg" alt="MANVI: −54% coding-agent input tokens across 600 runs" width="200"></picture></a>
+  <a href="https://github.com/bharathvbcr/Jarvis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-jarvis-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-jarvis-light.svg"><img src="assets/card-jarvis-dark.svg" alt="Jarvis: No model decisions when replaying learned desktop tasks" width="200"></picture></a>
+  <a href="https://github.com/bharathvbcr/GitPulse"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-waylode-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-waylode-light.svg"><img src="assets/card-waylode-dark.svg" alt="Waylode: 1.11 ms to refresh 30k commits, down from 25.19 ms" width="200"></picture></a>
+  <a href="https://scholarlm.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-scholarlm-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-scholarlm-light.svg"><img src="assets/card-scholarlm-dark.svg" alt="ScholarLM: 97.7% precision on the LitQA2 questions it answered" width="200"></picture></a>
+  <a href="https://github.com/bharathvbcr/DevType"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-devtype-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-devtype-light.svg"><img src="assets/card-devtype-dark.svg" alt="DevType: Offline proofread, rewrite and translate, all on your Mac" width="200"></picture></a>
+  <a href="https://github.com/bharathvbcr/Vani"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-vani-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-vani-light.svg"><img src="assets/card-vani-dark.svg" alt="Vani: 0.17 s best time for a 500-posting update, down from 2.92 s" width="200"></picture></a>
+  <a href="https://github.com/bharathvbcr/Brain-Inspired_Neural_Network"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-binn-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-binn-light.svg"><img src="assets/card-binn-dark.svg" alt="BINN: 0.8320 on Spiking Heidelberg Digits, 12 of 12 seeds at 0.80 or more" width="200"></picture></a>
+  <a href="https://github.com/bharathvbcr/SpikeTrack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-spiketrack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-spiketrack-light.svg"><img src="assets/card-spiketrack-dark.svg" alt="SpikeTrack: 0.5695 held-out HOTA, against 0.5700 at full precision" width="200"></picture></a>
+  <a href="https://github.com/bharathvbcr/Lappi-decision"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-lappi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-lappi-light.svg"><img src="assets/card-lappi-dark.svg" alt="Lappi: 0.857 top-1 on typed choices in the v0.1 preview" width="200"></picture></a>
+  <a href="https://github.com/bharathvbcr/nanolab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-nanolab-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-nanolab-light.svg"><img src="assets/card-nanolab-dark.svg" alt="nanolab: 378/378 checks passing in a small language-model training lab" width="200"></picture></a>
+  <a href="https://github.com/bharathvbcr/gemma-metal"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-gemma-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-gemma-light.svg"><img src="assets/card-gemma-dark.svg" alt="gemma-metal: Split KV ring caches for sliding and global attention" width="200"></picture></a>
 </div>
 
 <details>
@@ -354,7 +354,7 @@ flowchart TB
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/strip-next-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/strip-next-light.svg">
-    <img src="assets/strip-next-dark.svg" alt="" width="100%">
+    <img src="assets/strip-next-dark.svg" alt="" width="340">
   </picture>
 </div>
 
@@ -364,7 +364,7 @@ flowchart TB
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/roadmap-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/roadmap-light.svg">
-    <img src="assets/roadmap-dark.svg" alt="Four directions, from today to next, for Lappi, ojas, BINN and DevMap. Details below." width="600">
+    <img src="assets/roadmap-dark.svg" alt="Four directions, from today to next, for Lappi, ojas, BINN and DevMap. Details below." width="340">
   </picture>
 </div>
 
@@ -379,7 +379,7 @@ These are directions, each grounded in what the repositories themselves record a
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/strip-research-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/strip-research-light.svg">
-    <img src="assets/strip-research-dark.svg" alt="" width="100%">
+    <img src="assets/strip-research-dark.svg" alt="" width="340">
   </picture>
 </div>
 
@@ -396,7 +396,7 @@ Biomedical computing: **[GenoThermal_Targeting](https://github.com/bharathvbcr/G
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/strip-also-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/strip-also-light.svg">
-    <img src="assets/strip-also-dark.svg" alt="" width="100%">
+    <img src="assets/strip-also-dark.svg" alt="" width="340">
   </picture>
 </div>
 
@@ -423,7 +423,7 @@ Everything has a page at **[apps.vbcr.dev](https://apps.vbcr.dev/)**.
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/strip-tech-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/strip-tech-light.svg">
-    <img src="assets/strip-tech-dark.svg" alt="" width="100%">
+    <img src="assets/strip-tech-dark.svg" alt="" width="340">
   </picture>
 </div>
 
@@ -433,7 +433,7 @@ Everything has a page at **[apps.vbcr.dev](https://apps.vbcr.dev/)**.
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/tech-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/tech-light.svg">
-    <img src="assets/tech-dark.svg" alt="Tech stack. Product: TypeScript, React, Svelte 5, Tauri 2, MCP. ML: PyTorch, MLX, Vertex AI. Systems: Rust, Go, Swift, Metal 4, CUDA." width="600">
+    <img src="assets/tech-dark.svg" alt="Tech stack. Product: TypeScript, React, Svelte 5, Tauri 2, MCP. ML: PyTorch, MLX, Vertex AI. Systems: Rust, Go, Swift, Metal 4, CUDA." width="340">
   </picture>
 </div>
 
@@ -441,7 +441,7 @@ Everything has a page at **[apps.vbcr.dev](https://apps.vbcr.dev/)**.
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/strip-activity-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/strip-activity-light.svg">
-    <img src="assets/strip-activity-dark.svg" alt="" width="100%">
+    <img src="assets/strip-activity-dark.svg" alt="" width="340">
   </picture>
 </div>
 
@@ -460,6 +460,6 @@ Everything has a page at **[apps.vbcr.dev](https://apps.vbcr.dev/)**.
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
-    <img src="assets/footer-dark.svg" alt="" width="100%">
+    <img src="assets/footer-dark.svg" alt="" width="400">
   </picture>
 </div>
