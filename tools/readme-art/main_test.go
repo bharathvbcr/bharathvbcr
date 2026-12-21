@@ -165,6 +165,30 @@ func TestCardsMatchTheirProof(t *testing.T) {
 	}
 }
 
+func TestMemoryFiguresMatchTheirProof(t *testing.T) {
+	for _, k := range peaks {
+		for _, v := range []string{k.before, k.after, k.beforeUnit, k.afterUnit} {
+			if !strings.Contains(k.proof, v) {
+				t.Errorf("%s: %q is not in its proof", k.what, v)
+			}
+		}
+	}
+	if got, err := gigabytes("1,000", "MiB"); err != nil || got != 1.048576 {
+		t.Errorf("1,000 MiB = %v GB, %v", got, err)
+	}
+	for _, bad := range [][2]string{{"", "GB"}, {"-1", "GB"}, {"NaN", "GB"}, {"1", "MB"}} {
+		if got, err := gigabytes(bad[0], bad[1]); err == nil {
+			t.Errorf("%v: got %v, want an error", bad, got)
+		}
+	}
+}
+
+func TestTechAltTextMatches(t *testing.T) {
+	if !strings.Contains(readme(t), "assets/tech-dark.svg\" alt=\""+techAlt()+"\"") {
+		t.Errorf("README alt text should be %q", techAlt())
+	}
+}
+
 func TestStripsSitAboveTheirHeadings(t *testing.T) {
 	doc := readme(t)
 	for _, s := range strips {

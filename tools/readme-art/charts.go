@@ -249,6 +249,9 @@ func claims() []claim {
 		claim{"At a glance", "Texas Tech University Health Sciences Center"},
 		claim{"At a glance", "M.S. Biomedical Engineering, Arizona State University (2024)"},
 	)
+	for _, k := range peaks {
+		cs = append(cs, claim{"Measured", k.proof})
+	}
 	for _, c := range cards {
 		cs = append(cs, claim{c.section, c.proof})
 	}

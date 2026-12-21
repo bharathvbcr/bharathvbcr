@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 332" role="img" aria-labelledby="t">
+<title id="t">Tech stack. Product: TypeScript, React, Svelte 5, Tauri 2, MCP. ML: PyTorch, MLX, Vertex AI. Systems: Rust, Go, Swift, Metal 4, CUDA.</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#2a0000}
+.m{fill:#6b3333}
+</style>
+<rect width="600" height="332" rx="15" fill="#fff5f5"/>
+<rect x="16" y="16" width="568" height="92" rx="10" fill="#ffe8e8"/><text x="28" y="40" font-size="16" class="m">Product</text>
+<rect x="28" y="53" width="100" height="42" rx="6" fill="#ffffff" stroke="#b34747"/><text x="78" y="80" font-size="16" font-weight="600" text-anchor="middle" style="fill:#2a0000">TypeScript</text>
+<rect x="138" y="53" width="100" height="42" rx="6" fill="#ffffff" stroke="#b34747"/><text x="188" y="80" font-size="16" font-weight="600" text-anchor="middle" style="fill:#2a0000">React</text>
+<rect x="248" y="53" width="100" height="42" rx="6" fill="#ffffff" stroke="#b34747"/><text x="298" y="80" font-size="16" font-weight="600" text-anchor="middle" style="fill:#2a0000">Svelte 5</text>
+<rect x="358" y="53" width="100" height="42" rx="6" fill="#ffffff" stroke="#b34747"/><text x="408" y="80" font-size="16" font-weight="600" text-anchor="middle" style="fill:#2a0000">Tauri 2</text>
+<rect x="468" y="53" width="100" height="42" rx="6" fill="#ffffff" stroke="#b34747"/><text x="518" y="80" font-size="16" font-weight="600" text-anchor="middle" style="fill:#2a0000">MCP</text>
+<path d="M58 108v12" stroke="#b34747" stroke-width="3"/><path d="M102 108v12" stroke="#b34747" stroke-width="3"/><path d="M146 108v12" stroke="#b34747" stroke-width="3"/><path d="M190 108v12" stroke="#b34747" stroke-width="3"/><path d="M234 108v12" stroke="#b34747" stroke-width="3"/><path d="M278 108v12" stroke="#b34747" stroke-width="3"/><path d="M322 108v12" stroke="#b34747" stroke-width="3"/><path d="M366 108v12" stroke="#b34747" stroke-width="3"/><path d="M410 108v12" stroke="#b34747" stroke-width="3"/><path d="M454 108v12" stroke="#b34747" stroke-width="3"/><path d="M498 108v12" stroke="#b34747" stroke-width="3"/><path d="M542 108v12" stroke="#b34747" stroke-width="3"/><rect x="16" y="120" width="568" height="92" rx="10" fill="#ffe8e8"/><text x="28" y="144" font-size="16" class="m">ML</text>
+<rect x="28" y="157" width="174" height="42" rx="6" fill="#ffffff" stroke="#b34747"/><text x="115" y="184" font-size="16" font-weight="600" text-anchor="middle" style="fill:#2a0000">PyTorch</text>
+<rect x="212" y="157" width="174" height="42" rx="6" fill="#ffffff" stroke="#b34747"/><text x="299" y="184" font-size="16" font-weight="600" text-anchor="middle" style="fill:#2a0000">MLX</text>
+<rect x="396" y="157" width="174" height="42" rx="6" fill="#ffffff" stroke="#b34747"/><text x="483" y="184" font-size="16" font-weight="600" text-anchor="middle" style="fill:#2a0000">Vertex AI</text>
+<path d="M58 212v12" stroke="#b34747" stroke-width="3"/><path d="M102 212v12" stroke="#b34747" stroke-width="3"/><path d="M146 212v12" stroke="#b34747" stroke-width="3"/><path d="M190 212v12" stroke="#b34747" stroke-width="3"/><path d="M234 212v12" stroke="#b34747" stroke-width="3"/><path d="M278 212v12" stroke="#b34747" stroke-width="3"/><path d="M322 212v12" stroke="#b34747" stroke-width="3"/><path d="M366 212v12" stroke="#b34747" stroke-width="3"/><path d="M410 212v12" stroke="#b34747" stroke-width="3"/><path d="M454 212v12" stroke="#b34747" stroke-width="3"/><path d="M498 212v12" stroke="#b34747" stroke-width="3"/><path d="M542 212v12" stroke="#b34747" stroke-width="3"/><rect x="16" y="224" width="568" height="92" rx="10" fill="#ffe8e8"/><text x="28" y="248" font-size="16" class="m">Systems</text>
+<rect x="28" y="261" width="100" height="42" rx="6" fill="#8B0000" stroke="#b34747"/><text x="78" y="288" font-size="16" font-weight="600" text-anchor="middle" style="fill:#ffffff">Rust</text>
+<rect x="138" y="261" width="100" height="42" rx="6" fill="#8B0000" stroke="#b34747"/><text x="188" y="288" font-size="16" font-weight="600" text-anchor="middle" style="fill:#ffffff">Go</text>
+<rect x="248" y="261" width="100" height="42" rx="6" fill="#8B0000" stroke="#b34747"/><text x="298" y="288" font-size="16" font-weight="600" text-anchor="middle" style="fill:#ffffff">Swift</text>
+<rect x="358" y="261" width="100" height="42" rx="6" fill="#8B0000" stroke="#b34747"/><text x="408" y="288" font-size="16" font-weight="600" text-anchor="middle" style="fill:#ffffff">Metal 4</text>
+<rect x="468" y="261" width="100" height="42" rx="6" fill="#8B0000" stroke="#b34747"/><text x="518" y="288" font-size="16" font-weight="600" text-anchor="middle" style="fill:#ffffff">CUDA</text>
+</svg>

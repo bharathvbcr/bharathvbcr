@@ -288,6 +288,12 @@ func render() (map[string]string, error) {
 		if err != nil {
 			return nil, err
 		}
+		mem, err := memory(p)
+		if err != nil {
+			return nil, err
+		}
+		files["memory-"+p.name+".svg"] = mem
+		files["tech-"+p.name+".svg"] = tech(p)
 		files["hero-"+p.name+".svg"] = hero(p)
 		files["results-"+p.name+".svg"] = results
 		files["stack-"+p.name+".svg"] = stack(p)

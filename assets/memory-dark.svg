@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 336" role="img" aria-labelledby="t">
+<title id="t">Peak memory, before and after, for ojas and tessl</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#ffffff}
+.m{fill:#d9b3b3}
+</style>
+<rect width="600" height="336" rx="15" fill="#1a0000"/>
+<text x="28" y="40" font-size="19" font-weight="700">ojas</text><text x="572" y="40" font-size="17" text-anchor="end" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">18.08 → 3.96 GB</text>
+<text x="28" y="62" font-size="16" class="m">Activation checkpointing, 0.8B model</text>
+<rect x="28" y="72" width="269.5" height="11" rx="3" fill="#4a0000" stroke="#b34747"/><rect x="28" y="86" width="59.0" height="11" rx="3" fill="#ff6b6b"/>
+<text x="28" y="132" font-size="19" font-weight="700">ojas</text><text x="572" y="132" font-size="17" text-anchor="end" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">11.81 → 6.63 GB</text>
+<text x="28" y="154" font-size="16" class="m">LoRA gradient skipping, 2B model</text>
+<rect x="28" y="164" width="176.0" height="11" rx="3" fill="#4a0000" stroke="#b34747"/><rect x="28" y="178" width="98.8" height="11" rx="3" fill="#ff6b6b"/>
+<text x="28" y="224" font-size="19" font-weight="700">tessl</text><text x="572" y="224" font-size="17" text-anchor="end" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">≤1,911 MiB vs 33.6 GiB</text>
+<text x="28" y="246" font-size="16" class="m">Long mixed-length inputs, against PyTorch</text>
+<rect x="28" y="256" width="537.7" height="11" rx="3" fill="#4a0000" stroke="#ff6b6b" stroke-width="1.5" stroke-dasharray="5 4"/><rect x="28" y="270" width="29.9" height="11" rx="3" fill="#ff6b6b"/>
+<rect x="28" y="300" width="14" height="14" rx="3" fill="#4a0000" stroke="#b34747"/><text x="50" y="312" font-size="16" class="m">Before</text>
+<rect x="122" y="300" width="14" height="14" rx="3" fill="#ff6b6b"/><text x="144" y="312" font-size="16" class="m">Now</text>
+<rect x="204" y="300" width="14" height="14" rx="3" fill="#4a0000" stroke="#ff6b6b" stroke-width="1.5" stroke-dasharray="4 3"/><text x="226" y="312" font-size="16" class="m">PyTorch, out of memory</text>
+<text x="572" y="312" font-size="16" text-anchor="end" class="m">Same scale</text>
+</svg>

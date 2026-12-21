@@ -102,6 +102,14 @@ Each figure comes from the project's own benchmark record, with its conditions. 
 
 <div align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/memory-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/memory-light.svg">
+    <img src="assets/memory-dark.svg" alt="Peak memory before and after: ojas checkpointing 18.08 to 3.96 GB; ojas LoRA gradient skipping 11.81 to 6.63 GB; tessl fits in 1,911 MiB where PyTorch runs out at 33.6 GiB." width="600">
+  </picture>
+</div>
+
+<div align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/tokens-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/tokens-light.svg">
     <img src="assets/tokens-dark.svg" alt="MANVI input tokens per unit, showing how much read-only batching and Starlark scripting each removed." width="600">
@@ -421,11 +429,13 @@ Everything has a page at **[apps.vbcr.dev](https://apps.vbcr.dev/)**.
 
 ### Stack
 
-**Systems** &nbsp; ![Rust](https://img.shields.io/badge/Rust-8B0000?style=for-the-badge&logo=rust&logoColor=white) ![Go](https://img.shields.io/badge/Go-6B0000?style=for-the-badge&logo=go&logoColor=white) ![Metal](https://img.shields.io/badge/Metal_4-4a0000?style=for-the-badge&logo=apple&logoColor=white) ![CUDA](https://img.shields.io/badge/CUDA-8B0000?style=for-the-badge&logo=nvidia&logoColor=white) ![Swift](https://img.shields.io/badge/Swift-6B0000?style=for-the-badge&logo=swift&logoColor=white)
-
-**ML** &nbsp; ![PyTorch](https://img.shields.io/badge/PyTorch-8B0000?style=for-the-badge&logo=pytorch&logoColor=EE4C2C) ![MLX](https://img.shields.io/badge/MLX-6B0000?style=for-the-badge&logo=apple&logoColor=white) ![Vertex AI](https://img.shields.io/badge/Vertex_AI-4a0000?style=for-the-badge&logo=google-cloud&logoColor=white)
-
-**Product** &nbsp; ![TypeScript](https://img.shields.io/badge/TypeScript-8B0000?style=for-the-badge&logo=typescript&logoColor=white) ![Tauri](https://img.shields.io/badge/Tauri_2-6B0000?style=for-the-badge&logo=tauri&logoColor=white) ![Svelte](https://img.shields.io/badge/Svelte_5-4a0000?style=for-the-badge&logo=svelte&logoColor=white) ![React](https://img.shields.io/badge/React-8B0000?style=for-the-badge&logo=react&logoColor=61DAFB) ![MCP](https://img.shields.io/badge/MCP-6B0000?style=for-the-badge&logoColor=white)
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/tech-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/tech-light.svg">
+    <img src="assets/tech-dark.svg" alt="Tech stack. Product: TypeScript, React, Svelte 5, Tauri 2, MCP. ML: PyTorch, MLX, Vertex AI. Systems: Rust, Go, Swift, Metal 4, CUDA." width="600">
+  </picture>
+</div>
 
 <div align="center">
   <picture>
