@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 350" role="img" aria-labelledby="t">
+<title id="t">Upstream pull requests: four merged, one open</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#ffffff}
+.m{fill:#d9b3b3}
+</style>
+<rect width="600" height="350" rx="15" fill="#1a0000"/>
+<path d="M40 24V326" stroke="#b34747" stroke-width="3" stroke-linecap="round"/>
+<path d="M72 44C72 62 40 50 40 70" fill="none" stroke="#ff6b6b" stroke-width="2"/>
+<circle cx="72" cy="44" r="7" fill="#ff6b6b" stroke="#ff6b6b" stroke-width="2"/>
+<text x="96" y="46" font-size="18" font-weight="600">rust-lang/libc <tspan class="m" font-weight="400">#5609</tspan></text>
+<text x="96" y="68" font-size="16" class="m">Apple SIGPIPE fcntl commands</text>
+<text x="572" y="68" font-size="16" text-anchor="end">Merged</text>
+<path d="M72 106C72 124 40 112 40 132" fill="none" stroke="#ff6b6b" stroke-width="2"/>
+<circle cx="72" cy="106" r="7" fill="#ff6b6b" stroke="#ff6b6b" stroke-width="2"/>
+<text x="96" y="108" font-size="18" font-weight="600">madsmtm/objc2 <tspan class="m" font-weight="400">#870</tspan></text>
+<text x="96" y="130" font-size="16" class="m">Metal tensor calls marked unsafe</text>
+<text x="572" y="130" font-size="16" text-anchor="end">Merged</text>
+<path d="M72 168C72 186 40 174 40 194" fill="none" stroke="#ff6b6b" stroke-width="2"/>
+<circle cx="72" cy="168" r="7" fill="#ff6b6b" stroke="#ff6b6b" stroke-width="2"/>
+<text x="96" y="170" font-size="18" font-weight="600">eclipse-iceoryx/iceoryx2-go <tspan class="m" font-weight="400">#1</tspan></text>
+<text x="96" y="192" font-size="16" class="m">Official Go bindings, step 1</text>
+<text x="572" y="192" font-size="16" text-anchor="end">Merged</text>
+<path d="M72 230C72 248 40 236 40 256" fill="none" stroke="#ff6b6b" stroke-width="2"/>
+<circle cx="72" cy="230" r="7" fill="#ff6b6b" stroke="#ff6b6b" stroke-width="2"/>
+<text x="96" y="232" font-size="18" font-weight="600">GitoxideLabs/gitoxide <tspan class="m" font-weight="400">#3242</tspan></text>
+<text x="96" y="254" font-size="16" class="m">Report cancelled status scans</text>
+<text x="572" y="254" font-size="16" text-anchor="end">Merged</text>
+<path d="M72 292C72 310 40 298 40 318" fill="none" stroke="#ff6b6b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="72" cy="292" r="7" fill="#1a0000" stroke="#ff6b6b" stroke-width="2"/>
+<text x="96" y="294" font-size="18" font-weight="600">eclipse-iceoryx/iceoryx2-go <tspan class="m" font-weight="400">#8</tspan></text>
+<text x="96" y="316" font-size="16" class="m">Publish-subscribe, step 2</text>
+<text x="572" y="316" font-size="16" text-anchor="end">Open</text>
+</svg>

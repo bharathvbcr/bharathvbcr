@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 374" role="img" aria-labelledby="t">
+<title id="t">Where the stack goes next: four directions</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#ffffff}
+.m{fill:#d9b3b3}
+</style>
+<rect width="600" height="374" rx="15" fill="#1a0000"/>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7.5" refY="4" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#ff6b6b"/></marker></defs>
+<text x="28" y="38" font-size="16" class="m">Today</text><text x="312" y="38" font-size="16" class="m">Next</text>
+<rect x="16" y="52" width="252" height="66" rx="8" fill="#2a0000"/>
+<text x="28" y="80" font-size="18" font-weight="600">Lappi</text><text x="28" y="103" font-size="16" class="m">Main campaign on PyTorch</text>
+<path d="M268 85H300" stroke="#ff6b6b" stroke-width="2" marker-end="url(#a)"/>
+<rect x="300" y="52" width="284" height="66" rx="8" fill="none" stroke="#ff6b6b" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="312" y="91" font-size="16">Trained and served on my stack</text>
+<rect x="16" y="132" width="252" height="66" rx="8" fill="#2a0000"/>
+<text x="28" y="160" font-size="18" font-weight="600">ojas</text><text x="28" y="183" font-size="16" class="m">Reads the hardware plan</text>
+<path d="M268 165H300" stroke="#ff6b6b" stroke-width="2" marker-end="url(#a)"/>
+<rect x="300" y="132" width="284" height="66" rx="8" fill="none" stroke="#ff6b6b" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="312" y="171" font-size="16">Routes work across CPU and GPU</text>
+<rect x="16" y="212" width="252" height="66" rx="8" fill="#2a0000"/>
+<text x="28" y="240" font-size="18" font-weight="600">BINN</text><text x="28" y="263" font-size="16" class="m">Pinned to tessl 0.1.4</text>
+<path d="M268 245H300" stroke="#ff6b6b" stroke-width="2" marker-end="url(#a)"/>
+<rect x="300" y="212" width="284" height="66" rx="8" fill="none" stroke="#ff6b6b" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="312" y="251" font-size="16">Read-out on current kernels</text>
+<rect x="16" y="292" width="252" height="66" rx="8" fill="#2a0000"/>
+<text x="28" y="320" font-size="18" font-weight="600">DevMap</text><text x="28" y="343" font-size="16" class="m">Powers separate workflows</text>
+<path d="M268 325H300" stroke="#ff6b6b" stroke-width="2" marker-end="url(#a)"/>
+<rect x="300" y="292" width="284" height="66" rx="8" fill="none" stroke="#ff6b6b" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="312" y="331" font-size="16">One shared graph and policy layer</text>
+</svg>

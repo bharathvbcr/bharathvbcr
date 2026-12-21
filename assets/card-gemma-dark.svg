@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 148" role="img" aria-labelledby="t">
+<title id="t">gemma-metal: Split KV ring caches for sliding and global attention</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#ffffff}
+.m{fill:#d9b3b3}
+</style>
+<rect width="300" height="148" rx="15" fill="#1a0000"/>
+<text x="16" y="32" font-size="17" font-weight="600">gemma-metal</text><text x="284" y="32" font-size="14" text-anchor="end" class="m">In progress</text>
+<text x="16" y="82" font-size="32" font-weight="700" style="fill:#ff6b6b">Split KV</text>
+<g transform="translate(236 50)"><path d="M3 35v-12" stroke="#b34747" stroke-width="3" stroke-linecap="round"/><path d="M10 35v-26" stroke="#ff6b6b" stroke-width="3" stroke-linecap="round"/><path d="M17 35v-8" stroke="#b34747" stroke-width="3" stroke-linecap="round"/><path d="M24 35v-34" stroke="#ff6b6b" stroke-width="3" stroke-linecap="round"/><path d="M31 35v-16" stroke="#b34747" stroke-width="3" stroke-linecap="round"/><path d="M38 35v-22" stroke="#ff6b6b" stroke-width="3" stroke-linecap="round"/><path d="M45 35v-10" stroke="#b34747" stroke-width="3" stroke-linecap="round"/></g>
+<text x="16" y="110" font-size="16" class="m">ring caches for sliding</text><text x="16" y="131" font-size="16" class="m">and global attention</text>
+</svg>

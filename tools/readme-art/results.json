@@ -1,0 +1,6 @@
+[
+  {"project": "Waylode", "metric": "30k-commit refresh", "before": "25.19", "after": "1.11", "unit": "ms"},
+  {"project": "Gusset", "metric": "Go to Rust serial call", "before": "90.3", "after": "10.6", "unit": "µs"},
+  {"project": "ojas", "metric": "Peak memory, activation checkpointing", "before": "18.08", "after": "3.96", "unit": "GB"},
+  {"project": "MANVI", "metric": "Coding-agent input tokens", "before": "245,117", "after": "110,621", "unit": ""}
+]

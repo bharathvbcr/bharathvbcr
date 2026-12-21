@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 148" role="img" aria-labelledby="t">
+<title id="t">Waylode: 1.11 ms to refresh 30k commits, down from 25.19 ms</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#2a0000}
+.m{fill:#6b3333}
+</style>
+<rect width="300" height="148" rx="15" fill="#fff5f5"/>
+<text x="16" y="32" font-size="17" font-weight="600">Waylode</text><text x="284" y="32" font-size="14" text-anchor="end" class="m">Products</text>
+<text x="16" y="82" font-size="32" font-weight="700" style="fill:#8B0000">1.11 ms</text>
+<g transform="translate(236 50)"><rect x="2" y="3" width="44" height="30" rx="4" fill="none" stroke="#8B0000" stroke-width="2"/><path d="M2 12H46" stroke="#8B0000" stroke-width="2"/><path d="M9 20H32M9 26H24" stroke="#b34747" stroke-width="3" stroke-linecap="round"/></g>
+<text x="16" y="110" font-size="16" class="m">to refresh 30k commits,</text><text x="16" y="131" font-size="16" class="m">down from 25.19 ms</text>
+</svg>
